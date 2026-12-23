@@ -1,0 +1,14 @@
+Each policy uses 1,152 weak pairs at -24 dB and 1,152 separate singles.
+policy      map pass  joint pass  joint failure   missed  wrong pair   false additions
+eight           1148         433         62.41%      474         244      62 (5.38%)
+fixed           1150         493         57.20%      492         167      60 (5.21%)
+adaptive        1152         625         45.75%      386         141      63 (5.47%)
+Adaptive vs fixed: 199 gained, 67 lost, net +11.46 percentage points.
+Examples (zero-based IDs)
+profile 0, case 15: (4, 5) -> (4,), -20.18 dB, second_missed
+profile 0, case 22: (2, 10) -> (2, 4), -18.34 dB, wrong_pair
+Verified against archived totals. No model was run.
+Periodic model: mode outside gap at 72/81 temperatures (88.89%).
+Differential evolution: stopping tolerance missed in 22/56 starts (39.29%).
+16% across the range: graded peak 23.5% lower. At 20 C only: single peak 14.4% lower.
+These are screen and optimization diagnostics, not a generator success rate.

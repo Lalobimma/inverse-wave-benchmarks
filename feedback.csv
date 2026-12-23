@@ -1,0 +1,3 @@
+case_id,origin,run_or_model,prompt_version,change_under_test,reference_sites,selected_sites,field_error_dB,field_pass,joint_pass,failure_category,review_status,retest,time_s,tool_calls,human_edits
+P00-C15,archived_simulation,direct_adaptive,N/A,synchronized ninth,4 and 5,4,-20.184786281,yes,no,second missed,recounted from saved results,,,,
+P00-C22,archived_simulation,direct_adaptive,N/A,synchronized ninth,2 and 10,2 and 4,-18.343648098,yes,no,wrong pair,recounted from saved results,,,,

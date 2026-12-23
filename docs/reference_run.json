@@ -1,0 +1,52 @@
+{
+  "acoustics": {
+    "counts": {
+      "adaptive": {
+        "false_addition": 63,
+        "joint_pass": 625,
+        "map_pass": 1152,
+        "second_missed": 386,
+        "single_call": 1089,
+        "wrong_pair": 141
+      },
+      "eight": {
+        "false_addition": 62,
+        "joint_pass": 433,
+        "map_only_failure": 1,
+        "map_pass": 1148,
+        "second_missed": 474,
+        "single_call": 1090,
+        "wrong_pair": 244
+      },
+      "fixed": {
+        "false_addition": 60,
+        "joint_pass": 493,
+        "map_pass": 1150,
+        "second_missed": 492,
+        "single_call": 1092,
+        "wrong_pair": 167
+      }
+    },
+    "decisions_checked": 6912,
+    "profiles": 96
+  },
+  "numpy": "1.26.4",
+  "periodic": {
+    "covered_C": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "max_edge_difference_Hz": 1.6282909065523654e-07,
+    "outside": 72,
+    "temperatures": 81
+  },
+  "scipy": "1.13.1",
+  "seed": 612404
+}
