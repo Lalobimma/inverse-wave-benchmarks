@@ -1,6 +1,6 @@
 # Inverse wave benchmarks
 
-This private research repository tests two ways that a wave calculation can mislead a design decision. An accurate pressure map can hide a missing source. A periodic band gap can shift away from the intended frequency as temperature changes.
+This research repository tests two ways that a wave calculation can mislead a design decision. An accurate pressure map can hide a missing source. A periodic band gap can shift away from the intended frequency as temperature changes.
 
 The [163-page research draft](docs/Acoustic_Research_Draft.pdf) covers the acoustic work. It is a working manuscript. The periodic beam benchmark is a separate simulation study.
 
